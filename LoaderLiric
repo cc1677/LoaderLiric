@@ -1,3 +1,6 @@
+local Players = game:GetService("Players")
+local StarterGui = game:GetService("StarterGui")
+
 local PlaceId = game.PlaceId
 
 local Games = {
@@ -10,8 +13,17 @@ if Games[PlaceId] then
     end)
     if not success then
         warn("Failed to load script for this game: " .. tostring(err))
+        StarterGui:SetCore("SendNotification", {
+            Title = "Liric Hub",
+            Text = "Failed to load the script for this game.",
+            Duration = 5
+        })
     end
 else
-    
-    loadstring(game:HttpGet("https://githubusercontent.com"))()
+    warn("Unsupported game PlaceId: " .. tostring(PlaceId))
+    StarterGui:SetCore("SendNotification", {
+        Title = "Liric Hub",
+        Text = "This game is not supported yet.",
+        Duration = 5
+    })
 end
