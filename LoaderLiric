@@ -8,6 +8,7 @@ local Games = {
     [117264549000646] = "https://raw.githubusercontent.com/cc1677/Legend-piece/refs/heads/main/LegendPiece",
     [116921506811323] = "https://raw.githubusercontent.com/cc1677/8-Balls-Duels/refs/heads/main/8%20Balls%20Duels",
     [18337464872] = "https://raw.githubusercontent.com/cc1677/WeakLegacy2/refs/heads/main/WeakLegacy2"
+    [17625359962] = "https://raw.githubusercontent.com/cc1677/Rivals/refs/heads/main/Rivals"
 }
 
 if Games[PlaceId] then
