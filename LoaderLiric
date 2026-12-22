@@ -5,7 +5,8 @@ local PlaceId = game.PlaceId
 
 local Games = {
     [3956818381] = "https://raw.githubusercontent.com/cc1677/Ninja-legends-Liric/refs/heads/main/NinjaLegendsLiric",
-    [117264549000646] = "https://raw.githubusercontent.com/cc1677/Legend-piece/refs/heads/main/LegendPiece"
+    [117264549000646] = "https://raw.githubusercontent.com/cc1677/Legend-piece/refs/heads/main/LegendPiece",
+    [116921506811323] = "https://raw.githubusercontent.com/cc1677/8-Balls-Duels/refs/heads/main/8%20Balls%20Duels"
 }
 
 if Games[PlaceId] then
